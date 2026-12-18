@@ -159,7 +159,7 @@ def test_upgrade_kernel_rebuild_systemd_boot_normal(mocker: MockerFixture,
         def write(self, _value: Any) -> None:
             pass
 
-        def readlines(self) -> list[Any]:  # ruff:ignore[no-self-use]
+        def readlines(self) -> list[Any]:  # ruff:ignore[unused-self]
             return []
 
         def __enter__(self) -> Self:
@@ -188,7 +188,7 @@ def test_upgrade_kernel_rebuild_systemd_boot_normal(mocker: MockerFixture,
         def mkdir(self, *args: Any, **kwargs: Any) -> None:
             pass
 
-        def exists(self) -> bool:  # ruff:ignore[no-self-use]
+        def exists(self) -> bool:  # ruff:ignore[unused-self]
             return False
 
         def unlink(self) -> None:
@@ -197,7 +197,7 @@ def test_upgrade_kernel_rebuild_systemd_boot_normal(mocker: MockerFixture,
         def joinpath(self, *args: Any) -> PathMock:
             return self
 
-        def is_file(self) -> bool:  # ruff:ignore[no-self-use]
+        def is_file(self) -> bool:  # ruff:ignore[unused-self]
             return True
 
         @override

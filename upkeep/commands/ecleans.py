@@ -85,7 +85,7 @@ def ecleans(ctx: click.Context, config: str | None = None, *, debug: bool = Fals
     - ``eclean-pkg --deep``
     - ``emaint --fix all``
     - Delete zero-length files under ``PKGDIR``
-    """  # ruff: ignore[docstring-missing-exception, escape-sequence-in-docstring]
+    """  # ruff: ignore[undocumented-raised-exception, escape-sequence-in-docstring]
     start_logging(ctx, debug=debug)
     try:
         _purge_directories(load_config(config))

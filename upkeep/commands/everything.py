@@ -75,7 +75,7 @@ def do_everything(ctx: click.Context,
     - ``emerge --sync``, wrapped by any configured ``[sync]`` hooks (skip with ``--no-sync``)
     - everything ``emerges`` does, including the kernel upgrade
     - everything ``ecleans`` does (skip with ``--no-clean``)
-    """  # ruff: ignore[docstring-missing-exception, escape-sequence-in-docstring]
+    """  # ruff: ignore[undocumented-raised-exception, escape-sequence-in-docstring]
     start_logging(ctx, debug=debug)
     try:
         sync_config = load_config(config).get('sync', {})

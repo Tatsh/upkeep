@@ -59,7 +59,7 @@ def emerges(ctx: click.Context,
 
     Anything listed under ``extra_args`` in the ``[emerge]`` table of the configuration file is
     appended to the ``@world`` update.
-    """  # ruff: ignore[docstring-missing-exception, escape-sequence-in-docstring]
+    """  # ruff: ignore[undocumented-raised-exception, escape-sequence-in-docstring]
     start_logging(ctx, debug=debug)
     live_rebuild = not no_live_rebuild
     preserved_rebuild = not no_preserved_rebuild

@@ -19,7 +19,7 @@ def test_rebuild_kernel_no_config_yes_gz(mocker: MockerFixture) -> None:
         def __init__(self, s: str) -> None:
             self.s = s
 
-        def write_bytes(self, _content: str, /) -> int:  # ruff:ignore[no-self-use]
+        def write_bytes(self, _content: str, /) -> int:  # ruff:ignore[unused-self]
             return 0
 
         def is_file(self) -> bool:
@@ -27,7 +27,7 @@ def test_rebuild_kernel_no_config_yes_gz(mocker: MockerFixture) -> None:
                 return False
             if self.s == CONFIG_GZ:
                 return True
-            raise Exception(self.s)  # ruff:ignore[raise-vanilla-class]
+            raise Exception(self.s)  # ruff:ignore[raise-exception-or-base-exception]
 
     mocker.patch('upkeep.utils.kernel.Path', new=FakePath)
     mocker.patch('upkeep.utils.kernel.chdir')
